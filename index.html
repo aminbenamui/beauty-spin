@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lucky Beauty Slot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>🎀 Lucky Beauty Spin 🎀</h1>
+
+    <p>Spin and Win a Discount!</p>
+
+    <div class="machine">
+
+        <div class="reel">
+            <div class="symbols" id="reel1"></div>
+        </div>
+
+        <div class="reel">
+            <div class="symbols" id="reel2"></div>
+        </div>
+
+        <div class="reel">
+            <div class="symbols" id="reel3"></div>
+        </div>
+
+    </div>
+
+    <button id="spinBtn">
+        SPIN
+    </button>
+
+</div>
+
+<div id="popup">
+
+    <div class="popup-card">
+
+        <h2>🎉 Congratulations!</h2>
+
+        <h1 id="prizeText"></h1>
+
+        <button onclick="closePopup()">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
